@@ -13,3 +13,20 @@
  *= require_tree .
  *= require_self
  */
+
+ .navbar-simple-airbnb {
+    justify-content: space-between;
+    background: rgb(250, 250, 250);
+}
+
+.navbar-simple-airbnb .navbar-collapse {
+    flex-grow: 0;
+}
+
+.navbar-simple-airbnb .navbar-brand img {
+    width: 40px;
+}
+
+body {
+    padding-top: 60px;
+}

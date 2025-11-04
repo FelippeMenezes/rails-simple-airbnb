@@ -1,0 +1,12 @@
+<div class="container w-50">
+    <h1>Edit flat</h1>
+    <%= simple_form_for @flat do |f| %>
+        <%= f.input :name %>
+        <%= f.input :address %>
+        <%= f.input :description, as: :text %>
+        <%= f.input :price_per_night, label: "Price per night" %>
+        <%= f.input :number_of_guests, label: "Number of guests" %>
+        <%= f.input :image_url, label: "Image URL" %>
+        <%= f.submit "Update Flat", class: "btn btn-primary" %>
+    <% end %>
+</div>

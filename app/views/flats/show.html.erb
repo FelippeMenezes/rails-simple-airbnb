@@ -1,0 +1,8 @@
+<div class="container">
+    <%= image_tag @flat.image_url, class: "img-fluid w-50 mb-3", alt: "Imagem de #{@flat.name}" %>
+    <h5 class="card-title"><%= @flat.name %></h5>
+    <p class="card-text"><%= @flat.description %></p>
+    <p class="card-text"><i class="fa-solid fa-location-dot"></i> <%= @flat.address %></p>
+    <p class="card-text"><i class="fa-solid fa-euro-sign"></i> $<%= @flat.price_per_night %></p>
+    <p class="card-text"><i class="fa-solid fa-users"></i> <%= @flat.number_of_guests %></p>
+</div>
